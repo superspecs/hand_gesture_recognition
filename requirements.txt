@@ -1,0 +1,15 @@
+# Pin MediaPipe: 0.10.15+ dropped mp.solutions (Hands) from the top-level API;
+# this project uses mp.solutions.hands — keep 0.10.14 unless you migrate to HandLandmarker tasks API.
+mediapipe==0.10.14
+opencv-python
+numpy
+# TensorFlow needs protobuf >= ~4.21 (provides `runtime_version`); older protobuf causes ImportError on `import tensorflow`.
+protobuf>=4.23.0,<6
+tensorflow
+pandas
+scikit-learn
+matplotlib
+speechrecognition
+google-generativeai
+ipython
+jupyter
