@@ -2,6 +2,8 @@
 
 This repository implements an end-to-end pipeline for **collecting hand landmark data**, **training a neural classifier** on those features, and **running real-time inference** combined with **speech input** and optional **generative-AI responses**. The intended demo maps recognized gestures to **two virtual “drones”** based on where the hand appears on screen.
 
+**Quick start (install and run only):** see [README_EXECUTION.md](README_EXECUTION.md).
+
 ---
 
 ## Table of contents
